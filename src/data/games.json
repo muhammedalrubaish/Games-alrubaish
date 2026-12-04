@@ -1,0 +1,35 @@
+[
+  {
+    "id": "mafia",
+    "name": "ورق المافيا",
+    "tagline": "وزّع أدوار المافيا على جوالات الشلة بشكل ورق البلوت.",
+    "players": "٥ – ٢٠ لاعب",
+    "url": "https://play-mafia-cards.vercel.app",
+    "icon": "/games/mafia.svg",
+    "colors": ["#14533C", "#0B3324", "#E3BE6A"],
+    "tag": "ورق",
+    "status": "live"
+  },
+  {
+    "id": "lagatnak",
+    "name": "لقطناك",
+    "tagline": "الكل يعرف الكلمة… إلا واحد. اكشفوه قبل لا يصرّفها.",
+    "players": "٣ – ١٢ لاعب",
+    "url": "https://lagatnak.vercel.app",
+    "icon": "/games/lagatnak.png",
+    "colors": ["#29221E", "#15110F", "#FFC531"],
+    "tag": "جديدة",
+    "status": "live"
+  },
+  {
+    "id": "spyfall",
+    "name": "الجاسوس",
+    "tagline": "سباي فول بالعربي: مين الجاسوس وأنتم في نفس المكان؟",
+    "players": "٣ – ١٢ لاعب",
+    "url": "/spyfall",
+    "icon": "/images/app-logo.png",
+    "colors": ["#0A0E17", "#05070C", "#00F2FE"],
+    "tag": "تخمين",
+    "status": "live"
+  }
+]
