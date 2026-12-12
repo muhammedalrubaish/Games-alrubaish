@@ -45,7 +45,7 @@ export default async function Home() {
     <main className={styles.page}>
       <header className={styles.hero}>
         <Image src="/icons/icon-192.png" alt="" width={72} height={72} className={styles.logo} priority />
-        <h1>ألعاب الربيش</h1>
+        <h1>ألعاب محمد الربيش</h1>
         <p>ألعاب الشلة في مكان واحد — افتح، وزّع، والعب.</p>
       </header>
 
@@ -81,7 +81,11 @@ export default async function Home() {
         })}
       </section>
 
-      <footer className={styles.foot}>صُنعت بحب · محمد الربيش</footer>
+      <footer className={styles.foot}>
+        صُنعت بحب · محمد الربيش
+        <br />
+        <a href="https://x.com/m_alrubaish" target="_blank" rel="noopener noreferrer" dir="ltr" style={{ color: "inherit", textDecoration: "none", opacity: 0.85 }}>@m_alrubaish</a>
+      </footer>
     </main>
   );
 }

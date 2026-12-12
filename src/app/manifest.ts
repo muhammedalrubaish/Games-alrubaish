@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "ألعاب الربيش",
-    short_name: "ألعاب الربيش",
+    name: "ألعاب محمد الربيش",
+    short_name: "ألعاب محمد الربيش",
     description: "ألعاب جماعية ورقية ورقمية — ورق المافيا، لقطناك، الجاسوس",
     start_url: "/",
     display: "standalone",
